@@ -32,5 +32,5 @@ Update page title | updateTitle | Updates page title using placeholders
 
 ## Partials
 
-* [`default`]()
-* [`player`]()
+* [`default`](https://github.com/cosmicradiotv/podcast-plugin/blob/master/components/episode/default.htm)
+* [`player`](https://github.com/cosmicradiotv/podcast-plugin/blob/master/components/episode/player.htm)

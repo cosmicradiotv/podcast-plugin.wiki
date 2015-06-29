@@ -3,7 +3,8 @@ Component | Episode
 Description | Displays an episode.
 
 ## Quick Example
-```
+
+```php
 title = "{{episode.title}} - {{show.name}}"
 url = "/show/:show_slug/episode/:episode_slug"
 
@@ -45,7 +46,7 @@ If both show's slug and episode's slug aren't set, the latest episode that match
 
 ### Latest Episode
 
-```
+```php
 title = "Latest Episode"
 url = "/latest"
 
